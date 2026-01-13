@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(224, 154, 226);
+    text-align: center;
+}
+
+.fox{
+    font-weight: bold;
+    font-size: 3rem;
+    background-color: rgb(201, 68, 206)  ;
+    margin-top: 0%;
+}
+
+.inputss{
+    background-color: rgb(235, 149, 223);
+    padding: 1rem;
+    border: 2px solid black;
+    width: 260px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-weight: 1000;
+    font-size: 1rem;
+
+}
+
+.he{
+    background-color: blueviolet;
+    border: 2px solid black;
+    padding: 0.3rem;
+    font-size: 1rem;
+    font-weight: bold;
+}

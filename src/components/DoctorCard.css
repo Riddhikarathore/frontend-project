@@ -1,0 +1,43 @@
+.doctor-card {
+  border: 1px solid #830278;
+  padding: 2rem;
+  border-radius: 15px;
+  width: 250px;
+  background: #d484db;
+  transition: 0.3s;
+  gap: 10rem;
+}
+
+.doctor-card:hover {
+  box-shadow: 0 8px 20px rgba(41, 3, 26, 0.2);
+}
+
+.doctor-card h3 {
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-weight: bolder;
+  font-size: 1.8rem;
+ 
+}
+
+.nahi{
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 500;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #d353cc;
+  margin: 0%;
+}
+
+.please{
+  text-align: center;
+  font-size: large;
+  background-color: rgb(214, 55, 206);
+  display: block;
+  margin: 0%;
+}
+  
+.doctorsection{
+  background-color: aqua;
+}

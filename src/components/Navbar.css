@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  height: 15vh;
+  background-color: #d614cc8a;
+  color: rgb(65, 6, 60);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.5s;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links li:hover {
+  color: #c41515;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+
+
+
+
